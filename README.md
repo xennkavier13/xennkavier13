@@ -35,7 +35,7 @@ Focused on <b>Frontend</b>, <b>Backend</b>, <b>Project Management</b>, and <b>Qu
 
 <a href="https://www.linkedin.com/in/kenn-xavier-dabon/"><code>LinkedIn ↗</code></a> &nbsp;
 <a href="mailto:kennxavier15@gmail.com"><code>Email ✉</code></a> &nbsp;
-<a href="https://github.com/xennkavier13/xnnkvr"><code>xnnkvr OS Repo ↗</code></a>
+<a href="xennkavier.dev"><code>xnnkvr portfolio ↗</code></a>
 
 </td>
 </tr>
